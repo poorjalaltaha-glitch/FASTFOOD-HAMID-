@@ -1,4 +1,5 @@
 name: Deploy FASTFOOD-HAMID- to GitHub Pages
+# Re-trigger deployment after Pages source was switched to GitHub Actions.
 
 on:
   push:
