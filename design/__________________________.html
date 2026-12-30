@@ -1,0 +1,499 @@
+<!DOCTYPE html><html lang="fa" dir="rtl" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>فست‌فود حمید — نسخه موبایل</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="0254d3fae59aa56a===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-black': '#0B0B0D',
+        'dark-charcoal': '#171719',
+        'vibrant-red': '#E52323',
+        'golden-yellow': '#FFC928',
+        'warm-gold': '#D9A441',
+        'primary': '#E52323',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#410002',
+        'on-primary-container': '#FFDAD5',
+        'secondary': '#FFC928',
+        'on-secondary': '#0B0B0D',
+        'secondary-container': '#3E2E00',
+        'on-secondary-container': '#FFDF95',
+        'tertiary': '#D9A441',
+        'on-tertiary': '#0B0B0D',
+        'surface': '#0B0B0D',
+        'on-surface': '#FFFFFF',
+        'surface-container-low': '#121215',
+        'surface-container': '#171719',
+        'surface-container-high': '#222226',
+        'surface-container-highest': '#2E2E34',
+        'on-surface-variant': '#C8C6C8',
+        'outline': '#929092',
+        'outline-variant': '#303032',
+        'success': '#22C55E',
+        'on-success': '#0B0B0D',
+        'error': '#FF5449',
+        'on-error': '#410002',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Lalezar"', 'sans-serif'],
+        'headline': ['"Vazirmatn"', 'sans-serif'],
+        'title': ['"Vazirmatn"', 'sans-serif'],
+        'body': ['"Vazirmatn"', 'sans-serif'],
+        'label': ['"Vazirmatn"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '64px', letterSpacing: '0px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '42px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-lg': ['32px', { lineHeight: '44px', letterSpacing: '0px', fontWeight: '800' }],
+        'headline-md': ['24px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Lalezar&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <div class="min-h-screen flex flex-col max-w-md mx-auto bg-surface">
+
+    <!-- Sticky Mobile Header -->
+    <header class="sticky top-0 z-40 bg-surface/90 backdrop-blur-md border-b border-outline-variant">
+      <div class="px-4 h-16 flex items-center justify-between gap-2">
+        <a href="#hero" class="flex items-center gap-2.5">
+          <div class="w-9 h-9 rounded-md bg-primary flex items-center justify-center text-on-primary shadow-md shadow-primary/30">
+            <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">local_fire_department</span>
+          </div>
+          <span class="font-display text-headline-md text-on-surface leading-none" data-design-text-token="headline-md">فست‌فود حمید</span>
+        </a>
+
+        <div class="flex items-center gap-2">
+          <a href="tel:02100000000" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-1.5 min-h-[40px] px-3.5 py-2 rounded-md bg-primary text-on-primary font-label text-label-sm shadow-md shadow-primary/25">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+            <span>سفارش</span>
+          </a>
+
+          <button type="button" id="mobile-menu-open" aria-label="باز کردن منو" class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-surface-container-high text-on-surface border border-outline-variant">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 flex flex-col gap-10 pb-10">
+
+      <!-- 1. Mobile Hero Section -->
+      <section id="hero" class="px-4 pt-5 flex flex-col gap-5">
+        <div class="relative rounded-xl overflow-hidden border border-tertiary/30 bg-surface-container">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDOSo9CULJpansHycubJj6pyyNqrHKtCN6jdk8OhmxipJLlpHYfJot5djTSuZEgOY05IKPKgEWYYS3cwBnGXBnwUcceJFtxWBr4hrxBpQu33kYfVnJTWYpuj3rcLIEWaQaY39GKQXk3U-ZEN_p35Y5SJjSVIZoc4j_ohax2P2ADsGLZjK95fvMjoBOPpnFU3JwEKv9orPk9jsGEnUW-MQdiXbl91zzDYQgPJbKHu34cIvAUhw" alt="غذاهای فست‌فود حمید" class="w-full aspect-[16/10] object-cover" data-stitch-original-src="e7636e0143ef7c99===../../images/hero_feast.jpg">
+          <div class="absolute inset-0 bg-gradient-to-t from-deep-black/85 via-transparent to-transparent"></div>
+          <div class="absolute bottom-3 right-3 inline-flex items-center gap-2 px-3 py-1 rounded-full bg-surface/85 backdrop-blur-md border border-outline-variant">
+            <span class="inline-block w-2 h-2 rounded-full bg-success" aria-hidden="true"></span>
+            <span class="font-label text-label-sm text-secondary">سفارش تلفنی فعال است</span>
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-3">
+          <h1 class="font-display text-display-lg-mobile text-on-surface text-balance" data-design-text-token="display-lg-mobile">
+            فست‌فود حمید؛ طعم خوشمزه‌ای که فراموش نمی‌کنی!
+          </h1>
+          <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+            با طعم‌های جذاب و غذاهای خوشمزه، تجربه‌ای متفاوت از فست‌فود داشته باش.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-2 gap-3">
+          <a href="#popular-menu" class="inline-flex items-center justify-center gap-2 min-h-[48px] px-4 py-3 rounded-md bg-secondary text-on-secondary font-label text-label-lg">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">restaurant_menu</span>
+            <span>مشاهده منو</span>
+          </a>
+          <a href="tel:02100000000" class="inline-flex items-center justify-center gap-2 min-h-[48px] px-4 py-3 rounded-md bg-primary text-on-primary font-label text-label-lg shadow-lg shadow-primary/30">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+            <span>تماس برای سفارش</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- 2. Mobile Food Categories (2-col touch-friendly grid) -->
+      <section id="categories" class="px-4 flex flex-col gap-4">
+        <h2 class="font-headline text-headline-md text-on-surface">دسته‌بندی غذاها</h2>
+        <div class="grid grid-cols-2 gap-3">
+          <button type="button" data-filter-target="پیتزا" class="category-card rounded-lg overflow-hidden bg-surface-container border border-outline-variant text-right">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBtCIY2ECEVLySocGDZ_bi4BZ30_90GQkkY3R3g1oDfGSTHL-xx4XpBMstfzABKlTHPbm9TGdhiS3QKEYiS6vPcdoaQcGSX0psVM_Hdfm1bMDHa4dk-7z0wIvsMAQJh36G8eEEjYe7yGVs2QRUg2X_PQ5jHqCinfZiMQCYQqc5BVKd5gevYHliMqQMZDEiMstJQxH4fz0GTZnko57o0e3SHDiB8v4ZdoSJFJfz57n-IBhfI" alt="پیتزا" class="w-full aspect-[4/3] object-cover" data-stitch-original-src="f76bf52a3c28c172===../../images/cat_pizza.jpg">
+            <div class="p-3 flex items-center justify-between">
+              <span class="font-headline text-title-md text-on-surface">پیتزا</span>
+              <span class="material-symbols-outlined text-secondary text-title-md" aria-hidden="true">local_pizza</span>
+            </div>
+          </button>
+          <button type="button" data-filter-target="برگر" class="category-card rounded-lg overflow-hidden bg-surface-container border border-outline-variant text-right">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCNScXaiDRlWp6PSYK3Uuz9LC5X-UFnsnmEYxQ7B7KHAFUFZYLSjehkrEcLIgRKo3AndNRwarclSdTo8tzJv-Xg8ctfFkvO5ivoIsIGNNbFkaBUmekmVDBgQFP8AEtvssaNjKstzO3VQy7fbkD75nTdEPfCJMC6wQ5VNEQLwUxMUiPl-A-isD7K9Arc32x37ETTGTwVU6kvAeiWiMREQYot0xFskbDOMb5MlbkCb9sG9_Hm" alt="برگر" class="w-full aspect-[4/3] object-cover" data-stitch-original-src="3599b9b5bc40143f===../../images/cat_burger.jpg">
+            <div class="p-3 flex items-center justify-between">
+              <span class="font-headline text-title-md text-on-surface">برگر</span>
+              <span class="material-symbols-outlined text-secondary text-title-md" aria-hidden="true">lunch_dining</span>
+            </div>
+          </button>
+          <button type="button" data-filter-target="سوخاری" class="category-card rounded-lg overflow-hidden bg-surface-container border border-outline-variant text-right">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCLJf4Bdl2KnDMK29gdqImLtnID0kvtVcS7EDQY2LzDhr9CqMN_Q47pWw8YloSsev-0HDWAgIfCLb0oTATpTTpjsDdgc5gozImxNVb-qLlCQEAFPVRvV-8o9uIpCplfWms2pjkbv-dMD3kFbx-9vY_aDzxnHI9qz8HU1q2QFroVN97AQ98NVUh6-eE0bf-Hcdm-UbiaOD07b9ZNbNbQyklxTm0gAyB09vwQol3n0T2jmDbG" alt="سوخاری" class="w-full aspect-[4/3] object-cover" data-stitch-original-src="33eb04afba768909===../../images/cat_fried.jpg">
+            <div class="p-3 flex items-center justify-between">
+              <span class="font-headline text-title-md text-on-surface">سوخاری</span>
+              <span class="material-symbols-outlined text-secondary text-title-md" aria-hidden="true">kebab_dining</span>
+            </div>
+          </button>
+          <button type="button" data-filter-target="پیش‌غذا" class="category-card rounded-lg overflow-hidden bg-surface-container border border-outline-variant text-right">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAyZiKYP6CCqeFtiFLaoqqrM6AarahdKptuczGGrqFn9ytXpeEaRXNvwy2hAWWhnAwA4v9sm1uimxqCaVGrfirAGdjad5ztIP9QlrqOQlf9ytT3H9YRTyrb-HScNQUYVXEkd4bBYStSO8BGGrhCjMUMyfLnp7IP38p-A_TS_GAn41jCW7w9kkUt7826ov1CvAUgYTOeUoRFgL1bGMeqzRhpCYin_DawDMMwtyi-Iz4PXT4metwXCQ" alt="پیش‌غذا" class="w-full aspect-[4/3] object-cover" data-stitch-original-src="48418772284833bf===../../images/cat_appetizer.jpg">
+            <div class="p-3 flex items-center justify-between">
+              <span class="font-headline text-title-md text-on-surface">پیش‌غذا</span>
+              <span class="material-symbols-outlined text-secondary text-title-md" aria-hidden="true">tapas</span>
+            </div>
+          </button>
+          <button type="button" data-filter-target="ساندویچ" class="category-card rounded-lg overflow-hidden bg-surface-container border border-outline-variant text-right">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCzG_gaRSpdEOFuyjgISpQHYGZzXR04Debdt0V4ZAG7u00C9iA9kt5dt5DR6rdfx9P2O7z_NGR-A4te2NVsGZzAPhXK454RlsC0BUdjJpH2ar-YI2BtkUbHqjfn-LW97g5mkKFJ0qekO5PK2NNFsagH17PcEj5OLV9RVtyKI5CIO_-JB7aJYUaecYU_VWxp-IV7DzeP1t8a3Us60m51jYKb7SxQw0llZW5A1KdsnpVqUyfykPxj" alt="ساندویچ" class="w-full aspect-[4/3] object-cover" data-stitch-original-src="d5de4e353d4b6a0d===../../images/cat_sandwich.jpg">
+            <div class="p-3 flex items-center justify-between">
+              <span class="font-headline text-title-md text-on-surface">ساندویچ</span>
+              <span class="material-symbols-outlined text-secondary text-title-md" aria-hidden="true">bakery_dining</span>
+            </div>
+          </button>
+          <button type="button" data-filter-target="فلافل لبنانی" class="category-card rounded-lg overflow-hidden bg-surface-container border border-outline-variant text-right">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAPv5BKWuOzPUwPqwgbk5WkK2v_Qb66irglxBOhSJgxyjweNmYYblWf6p0-bhEYfJDnTwb4z80a0eOz0UAZ1AD0LtYD1-7C9LxMiCeoxhIJ8v4r7nDzmvihKIuuopN9B1yJ4UEIGsfLw-zGsR4RgDpsLSJfdLvghwCrvniH7-CKqYlkf9TiG24omj7uWVBVR_IzAgrhQCINPzmB9YAP8rsxe5zP2cyoWwqxkN8-fiGzV1P2Db0" alt="فلافل لبنانی" class="w-full aspect-[4/3] object-cover" data-stitch-original-src="60d2d2ee7add29a4===../../images/cat_falafel.jpg">
+            <div class="p-3 flex items-center justify-between">
+              <span class="font-headline text-title-md text-on-surface">فلافل لبنانی</span>
+              <span class="material-symbols-outlined text-secondary text-title-md" aria-hidden="true">ramen_dining</span>
+            </div>
+          </button>
+        </div>
+      </section>
+
+      <!-- 3. Popular Food Section -->
+      <section id="popular-menu" class="px-4 flex flex-col gap-5">
+        <div>
+          <h2 class="font-headline text-headline-md text-on-surface mb-1">محبوب‌ترین غذاهای فست‌فود حمید</h2>
+          <p class="font-body text-body-md text-on-surface-variant">قیمت‌ها نمونه و قابل ویرایش هستند.</p>
+        </div>
+
+        <div class="flex flex-wrap gap-2">
+          <button type="button" data-filter="همه" class="filter-pill px-3.5 py-1.5 rounded-full font-label text-label-sm bg-primary text-on-primary">همه</button>
+          <button type="button" data-filter="پیتزا" class="filter-pill px-3.5 py-1.5 rounded-full font-label text-label-sm bg-surface-container-high text-on-surface-variant">پیتزا</button>
+          <button type="button" data-filter="برگر" class="filter-pill px-3.5 py-1.5 rounded-full font-label text-label-sm bg-surface-container-high text-on-surface-variant">برگر</button>
+          <button type="button" data-filter="سوخاری" class="filter-pill px-3.5 py-1.5 rounded-full font-label text-label-sm bg-surface-container-high text-on-surface-variant">سوخاری</button>
+          <button type="button" data-filter="پیش‌غذا" class="filter-pill px-3.5 py-1.5 rounded-full font-label text-label-sm bg-surface-container-high text-on-surface-variant">پیش‌غذا</button>
+          <button type="button" data-filter="ساندویچ" class="filter-pill px-3.5 py-1.5 rounded-full font-label text-label-sm bg-surface-container-high text-on-surface-variant">ساندویچ</button>
+          <button type="button" data-filter="فلافل لبنانی" class="filter-pill px-3.5 py-1.5 rounded-full font-label text-label-sm bg-surface-container-high text-on-surface-variant">فلافل لبنانی</button>
+        </div>
+
+        <div class="flex flex-col gap-4">
+          <!-- Item 1 -->
+          <article data-category="پیتزا" class="product-card bg-surface-container border border-outline-variant rounded-lg overflow-hidden flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBtCIY2ECEVLySocGDZ_bi4BZ30_90GQkkY3R3g1oDfGSTHL-xx4XpBMstfzABKlTHPbm9TGdhiS3QKEYiS6vPcdoaQcGSX0psVM_Hdfm1bMDHa4dk-7z0wIvsMAQJh36G8eEEjYe7yGVs2QRUg2X_PQ5jHqCinfZiMQCYQqc5BVKd5gevYHliMqQMZDEiMstJQxH4fz0GTZnko57o0e3SHDiB8v4ZdoSJFJfz57n-IBhfI" alt="انواع پیتزا" class="w-full aspect-[16/10] object-cover" data-stitch-original-src="f76bf52a3c28c172===../../images/cat_pizza.jpg">
+            <div class="p-4 flex flex-col gap-2">
+              <div class="flex items-center justify-between gap-2">
+                <h3 class="font-headline text-title-lg text-on-surface">انواع پیتزا (مخصوص حمید)</h3>
+                <span class="font-headline text-title-md text-secondary tabular-nums">۳۴۵,۰۰۰ تومان</span>
+              </div>
+              <p class="font-body text-body-md text-on-surface-variant">خمیر دست‌ساز با پنیر موزارلا و سس مخصوص سرآشپز.</p>
+              <p class="font-label text-label-sm text-outline">ترکیبات: پپرونی، ژامبون، قارچ، فلفل دلمه‌ای، پنیر موزارلا</p>
+              <div class="grid grid-cols-2 gap-2.5 pt-2">
+                <button type="button" data-open-product="pizza-special" class="min-h-[44px] px-3 py-2 rounded-md bg-surface-container-high text-on-surface border border-outline-variant font-label text-label-sm">مشاهده جزئیات</button>
+                <a href="tel:02100000000" class="inline-flex items-center justify-center gap-1 min-h-[44px] px-3 py-2 rounded-md bg-primary text-on-primary font-label text-label-sm">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+                  <span>سفارش تلفنی</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Item 2 -->
+          <article data-category="برگر" class="product-card bg-surface-container border border-outline-variant rounded-lg overflow-hidden flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCNScXaiDRlWp6PSYK3Uuz9LC5X-UFnsnmEYxQ7B7KHAFUFZYLSjehkrEcLIgRKo3AndNRwarclSdTo8tzJv-Xg8ctfFkvO5ivoIsIGNNbFkaBUmekmVDBgQFP8AEtvssaNjKstzO3VQy7fbkD75nTdEPfCJMC6wQ5VNEQLwUxMUiPl-A-isD7K9Arc32x37ETTGTwVU6kvAeiWiMREQYot0xFskbDOMb5MlbkCb9sG9_Hm" alt="انواع همبرگر" class="w-full aspect-[16/10] object-cover" data-stitch-original-src="3599b9b5bc40143f===../../images/cat_burger.jpg">
+            <div class="p-4 flex flex-col gap-2">
+              <div class="flex items-center justify-between gap-2">
+                <h3 class="font-headline text-title-lg text-on-surface">انواع همبرگر (دوبل ذغالی)</h3>
+                <span class="font-headline text-title-md text-secondary tabular-nums">۲۸۵,۰۰۰ تومان</span>
+              </div>
+              <p class="font-body text-body-md text-on-surface-variant">دو لایه گوشت گریل‌شده ذغالی با پنیر چدار و نان بریوش.</p>
+              <p class="font-label text-label-sm text-outline">ترکیبات: برگر دست‌ساز، چدار، پیاز کاراملی، سس دودی</p>
+              <div class="grid grid-cols-2 gap-2.5 pt-2">
+                <button type="button" data-open-product="double-burger" class="min-h-[44px] px-3 py-2 rounded-md bg-surface-container-high text-on-surface border border-outline-variant font-label text-label-sm">مشاهده جزئیات</button>
+                <a href="tel:02100000000" class="inline-flex items-center justify-center gap-1 min-h-[44px] px-3 py-2 rounded-md bg-primary text-on-primary font-label text-label-sm">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+                  <span>سفارش تلفنی</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Item 3 -->
+          <article data-category="سوخاری" class="product-card bg-surface-container border border-outline-variant rounded-lg overflow-hidden flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCLJf4Bdl2KnDMK29gdqImLtnID0kvtVcS7EDQY2LzDhr9CqMN_Q47pWw8YloSsev-0HDWAgIfCLb0oTATpTTpjsDdgc5gozImxNVb-qLlCQEAFPVRvV-8o9uIpCplfWms2pjkbv-dMD3kFbx-9vY_aDzxnHI9qz8HU1q2QFroVN97AQ98NVUh6-eE0bf-Hcdm-UbiaOD07b9ZNbNbQyklxTm0gAyB09vwQol3n0T2jmDbG" alt="بال و کتف سوخاری" class="w-full aspect-[16/10] object-cover" data-stitch-original-src="33eb04afba768909===../../images/cat_fried.jpg">
+            <div class="p-4 flex flex-col gap-2">
+              <div class="flex items-center justify-between gap-2">
+                <h3 class="font-headline text-title-lg text-on-surface">بال و کتف سوخاری</h3>
+                <span class="font-headline text-title-md text-secondary tabular-nums">۲۴۰,۰۰۰ تومان</span>
+              </div>
+              <p class="font-body text-body-md text-on-surface-variant">تکه‌های ترد مرغ مرینیت‌شده با ادویه مخصوص و سس سیر.</p>
+              <p class="font-label text-label-sm text-outline">ترکیبات: ۶ تکه بال و کتف، پودر کریسپی، سس باربیکیو</p>
+              <div class="grid grid-cols-2 gap-2.5 pt-2">
+                <button type="button" data-open-product="crispy-wings" class="min-h-[44px] px-3 py-2 rounded-md bg-surface-container-high text-on-surface border border-outline-variant font-label text-label-sm">مشاهده جزئیات</button>
+                <a href="tel:02100000000" class="inline-flex items-center justify-center gap-1 min-h-[44px] px-3 py-2 rounded-md bg-primary text-on-primary font-label text-label-sm">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+                  <span>سفارش تلفنی</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Item 4 -->
+          <article data-category="پیش‌غذا" class="product-card bg-surface-container border border-outline-variant rounded-lg overflow-hidden flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAyZiKYP6CCqeFtiFLaoqqrM6AarahdKptuczGGrqFn9ytXpeEaRXNvwy2hAWWhnAwA4v9sm1uimxqCaVGrfirAGdjad5ztIP9QlrqOQlf9ytT3H9YRTyrb-HScNQUYVXEkd4bBYStSO8BGGrhCjMUMyfLnp7IP38p-A_TS_GAn41jCW7w9kkUt7826ov1CvAUgYTOeUoRFgL1bGMeqzRhpCYin_DawDMMwtyi-Iz4PXT4metwXCQ" alt="سیب‌زمینی سرخ‌کرده" class="w-full aspect-[16/10] object-cover" data-stitch-original-src="48418772284833bf===../../images/cat_appetizer.jpg">
+            <div class="p-4 flex flex-col gap-2">
+              <div class="flex items-center justify-between gap-2">
+                <h3 class="font-headline text-title-lg text-on-surface">سیب‌زمینی سرخ‌کرده</h3>
+                <span class="font-headline text-title-md text-secondary tabular-nums">۱۳۵,۰۰۰ تومان</span>
+              </div>
+              <p class="font-body text-body-md text-on-surface-variant">خلال سیب‌زمینی ترد و طلایی همراه با دیپ پنیر چدار.</p>
+              <p class="font-label text-label-sm text-outline">ترکیبات: سیب‌زمینی تازه، پاپریکا، آویشن، دیپ پنیر</p>
+              <div class="grid grid-cols-2 gap-2.5 pt-2">
+                <button type="button" data-open-product="special-fries" class="min-h-[44px] px-3 py-2 rounded-md bg-surface-container-high text-on-surface border border-outline-variant font-label text-label-sm">مشاهده جزئیات</button>
+                <a href="tel:02100000000" class="inline-flex items-center justify-center gap-1 min-h-[44px] px-3 py-2 rounded-md bg-primary text-on-primary font-label text-label-sm">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+                  <span>سفارش تلفنی</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Item 5 -->
+          <article data-category="ساندویچ" class="product-card bg-surface-container border border-outline-variant rounded-lg overflow-hidden flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCzG_gaRSpdEOFuyjgISpQHYGZzXR04Debdt0V4ZAG7u00C9iA9kt5dt5DR6rdfx9P2O7z_NGR-A4te2NVsGZzAPhXK454RlsC0BUdjJpH2ar-YI2BtkUbHqjfn-LW97g5mkKFJ0qekO5PK2NNFsagH17PcEj5OLV9RVtyKI5CIO_-JB7aJYUaecYU_VWxp-IV7DzeP1t8a3Us60m51jYKb7SxQw0llZW5A1KdsnpVqUyfykPxj" alt="هات‌داگ" class="w-full aspect-[16/10] object-cover" data-stitch-original-src="d5de4e353d4b6a0d===../../images/cat_sandwich.jpg">
+            <div class="p-4 flex flex-col gap-2">
+              <div class="flex items-center justify-between gap-2">
+                <h3 class="font-headline text-title-lg text-on-surface">هات‌داگ</h3>
+                <span class="font-headline text-title-md text-secondary tabular-nums">۱۹۵,۰۰۰ تومان</span>
+              </div>
+              <p class="font-body text-body-md text-on-surface-variant">هات‌داگ تنوری با پنیر گودا و پیاز سوخاری ترد.</p>
+              <p class="font-label text-label-sm text-outline">ترکیبات: هات‌داگ ۹۰٪، پنیر گودا، خیارشور، سس خردل</p>
+              <div class="grid grid-cols-2 gap-2.5 pt-2">
+                <button type="button" data-open-product="cheese-hotdog" class="min-h-[44px] px-3 py-2 rounded-md bg-surface-container-high text-on-surface border border-outline-variant font-label text-label-sm">مشاهده جزئیات</button>
+                <a href="tel:02100000000" class="inline-flex items-center justify-center gap-1 min-h-[44px] px-3 py-2 rounded-md bg-primary text-on-primary font-label text-label-sm">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+                  <span>سفارش تلفنی</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Item 6 -->
+          <article data-category="فلافل لبنانی" class="product-card bg-surface-container border border-outline-variant rounded-lg overflow-hidden flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAPv5BKWuOzPUwPqwgbk5WkK2v_Qb66irglxBOhSJgxyjweNmYYblWf6p0-bhEYfJDnTwb4z80a0eOz0UAZ1AD0LtYD1-7C9LxMiCeoxhIJ8v4r7nDzmvihKIuuopN9B1yJ4UEIGsfLw-zGsR4RgDpsLSJfdLvghwCrvniH7-CKqYlkf9TiG24omj7uWVBVR_IzAgrhQCINPzmB9YAP8rsxe5zP2cyoWwqxkN8-fiGzV1P2Db0" alt="فلافل لبنانی" class="w-full aspect-[16/10] object-cover" data-stitch-original-src="60d2d2ee7add29a4===../../images/cat_falafel.jpg">
+            <div class="p-4 flex flex-col gap-2">
+              <div class="flex items-center justify-between gap-2">
+                <h3 class="font-headline text-title-lg text-on-surface">فلافل لبنانی</h3>
+                <span class="font-headline text-title-md text-secondary tabular-nums">۱۲۵,۰۰۰ تومان</span>
+              </div>
+              <p class="font-body text-body-md text-on-surface-variant">فلافل ترد و معطر لبنانی با سس کنجدی تاهینی و ترشی.</p>
+              <p class="font-label text-label-sm text-outline">ترکیبات: نخود، سبزی معطر، ترشی شلغم، سس تاهینی</p>
+              <div class="grid grid-cols-2 gap-2.5 pt-2">
+                <button type="button" data-open-product="lebanese-falafel" class="min-h-[44px] px-3 py-2 rounded-md bg-surface-container-high text-on-surface border border-outline-variant font-label text-label-sm">مشاهده جزئیات</button>
+                <a href="tel:02100000000" class="inline-flex items-center justify-center gap-1 min-h-[44px] px-3 py-2 rounded-md bg-primary text-on-primary font-label text-label-sm">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+                  <span>سفارش تلفنی</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 4. Special Offer Card -->
+      <section class="px-4">
+        <div class="rounded-xl overflow-hidden bg-surface-container border border-tertiary/40">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDfgzTD2Gicaci5pTCkoFeLLwh-kwDQB5QI2o5UUyXk5_HJQXpxGUokj47hlN8caz_-wVKn7p4gAAe9dvMmq_iy3p-EkjZ8MtQC1Uzn2NnCrx5l2GGb0NbB_KoDTjvcdFCvXKgl-GBtUmA6g6xPndVPThXNPrBMnXUqmPG-KwPr9WWnDRNFyKhILlW_ma9QXFelJV0AT9CpPdaTmQBqquQOepz1Iu_MyWY91j2cUEiCsVTSwok" alt="کمبوی ویژه فست‌فود حمید" class="w-full aspect-[16/9] object-cover" data-stitch-original-src="dc871740168ef07a===../../images/offer_combo.jpg">
+          <div class="p-5 flex flex-col gap-3">
+            <span class="self-start px-3 py-1 rounded-full bg-secondary text-on-secondary font-label text-label-sm">پیشنهاد ویژه نمونه — ۲۰٪ تخفیف</span>
+            <h2 class="font-headline text-headline-md text-on-surface">کمبوی دو نفره سرآشپز حمید</h2>
+            <p class="font-body text-body-md text-on-surface-variant">دوبل برگر + ۴ تکه بال سوخاری + سیب‌زمینی ویژه + ۲ نوشیدنی.</p>
+            <div class="flex items-center gap-3">
+              <span class="font-headline text-title-lg text-secondary tabular-nums">۴۶۰,۰۰۰ تومان</span>
+              <span class="font-body text-body-md text-outline line-through tabular-nums">۵۷۵,۰۰۰ تومان</span>
+            </div>
+            <a href="tel:02100000000" class="inline-flex items-center justify-center gap-2 min-h-[48px] px-5 py-3 rounded-md bg-primary text-on-primary font-label text-label-lg">
+              <span class="material-symbols-outlined" aria-hidden="true">call</span>
+              <span>سفارش تلفنی این کمبو</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Contact & Footer -->
+      <section id="contact" class="px-4 flex flex-col gap-4">
+        <div class="bg-surface-container border border-outline-variant rounded-xl p-5 flex flex-col gap-4">
+          <h2 class="font-headline text-headline-md text-on-surface">تماس و سفارش تلفنی (نمونه)</h2>
+          <p class="font-body text-body-md text-on-surface-variant">سفارش فقط از طریق تماس تلفنی انجام می‌شود.</p>
+          <div class="flex flex-col gap-2 text-body-md">
+            <p class="text-on-surface tabular-nums">تلفن نمونه: ۰۲۱-۰۰۰۰۰۰۰۰</p>
+            <p class="text-on-surface-variant">آدرس نمونه: تهران، خیابان نمونه، پلاک ۱۲۳</p>
+            <p class="text-on-surface-variant">ساعات کاری: ۱۱:۳۰ تا ۲۴:۰۰</p>
+          </div>
+          <a href="tel:02100000000" class="inline-flex items-center justify-center gap-2 min-h-[48px] px-5 py-3 rounded-md bg-primary text-on-primary font-label text-label-lg">
+            <span class="material-symbols-outlined" aria-hidden="true">call</span>
+            <span>تماس مستقیم برای سفارش</span>
+          </a>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="bg-surface-container-low border-t border-outline-variant px-4 py-8 text-center flex flex-col gap-3">
+      <p class="font-display text-title-lg text-on-surface">فست‌فود حمید</p>
+      <p class="font-label text-label-sm text-outline">© ۱۴۰۵ فست‌فود حمید — قیمت‌ها و اطلاعات تماس نمونه هستند.</p>
+    </footer>
+
+  </div>
+
+  <!-- Mobile Product Details Modal -->
+  <dialog id="product-detail-modal" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" aria-labelledby="modal-product-title" class="bg-surface-container text-on-surface border border-outline-variant rounded-xl p-0 max-w-sm w-full m-auto backdrop:bg-deep-black/85">
+    <div class="flex flex-col">
+      <div class="relative aspect-[16/9] bg-surface-container-high">
+        <img id="modal-product-img" src="https://lh3.googleusercontent.com/aida/ALJJyrBtCIY2ECEVLySocGDZ_bi4BZ30_90GQkkY3R3g1oDfGSTHL-xx4XpBMstfzABKlTHPbm9TGdhiS3QKEYiS6vPcdoaQcGSX0psVM_Hdfm1bMDHa4dk-7z0wIvsMAQJh36G8eEEjYe7yGVs2QRUg2X_PQ5jHqCinfZiMQCYQqc5BVKd5gevYHliMqQMZDEiMstJQxH4fz0GTZnko57o0e3SHDiB8v4ZdoSJFJfz57n-IBhfI" alt class="w-full h-full object-cover" data-stitch-original-src="f76bf52a3c28c172===../../images/cat_pizza.jpg">
+        <button type="button" id="modal-close-btn" aria-label="بستن" class="absolute top-3 left-3 w-9 h-9 rounded-full bg-deep-black/80 text-on-surface flex items-center justify-center">
+          <span class="material-symbols-outlined" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div class="p-5 flex flex-col gap-3">
+        <h2 id="modal-product-title" class="font-headline text-title-lg text-on-surface">نام محصول</h2>
+        <span id="modal-product-price" class="font-headline text-title-md text-secondary tabular-nums">قیمت نمونه</span>
+        <p id="modal-product-desc" class="font-body text-body-md text-on-surface-variant"></p>
+        <p id="modal-product-ingredients" class="font-label text-label-sm text-outline"></p>
+        <a href="tel:02100000000" class="mt-2 inline-flex items-center justify-center gap-2 min-h-[48px] px-5 py-3 rounded-md bg-primary text-on-primary font-label text-label-lg">
+          <span class="material-symbols-outlined" aria-hidden="true">call</span>
+          <span>تماس برای سفارش</span>
+        </a>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Mobile Drawer -->
+  <dialog id="mobile-nav-drawer" class="bg-surface-container text-on-surface border-l border-outline-variant p-6 max-w-xs w-full min-h-screen m-0 mr-auto backdrop:bg-deep-black/80">
+    <header class="flex items-center justify-between pb-4 mb-5 border-b border-outline-variant">
+      <span class="font-display text-headline-md text-on-surface">فست‌فود حمید</span>
+      <button type="button" id="mobile-menu-close" aria-label="بستن منو" class="w-9 h-9 rounded-full bg-surface-container-high text-on-surface flex items-center justify-center">
+        <span class="material-symbols-outlined" aria-hidden="true">close</span>
+      </button>
+    </header>
+    <nav class="flex flex-col gap-3">
+      <a href="#hero" class="drawer-link py-2 font-headline text-title-md text-on-surface">خانه</a>
+      <a href="#categories" class="drawer-link py-2 font-headline text-title-md text-on-surface">دسته‌بندی‌ها</a>
+      <a href="#popular-menu" class="drawer-link py-2 font-headline text-title-md text-on-surface">منوی غذا</a>
+      <a href="#contact" class="drawer-link py-2 font-headline text-title-md text-on-surface">تماس با ما</a>
+    </nav>
+  </dialog>
+
+  <script data-stitch-original-script="f76bf52a3c28c172===../../images/cat_pizza.jpg|||3599b9b5bc40143f===../../images/cat_burger.jpg|||33eb04afba768909===../../images/cat_fried.jpg|||48418772284833bf===../../images/cat_appetizer.jpg|||d5de4e353d4b6a0d===../../images/cat_sandwich.jpg|||60d2d2ee7add29a4===../../images/cat_falafel.jpg">
+    (function () {
+      const products = {
+        'pizza-special': { title: 'انواع پیتزا (مخصوص حمید)', price: '۳۴۵,۰۰۰ تومان (قیمت نمونه)', img: 'https://lh3.googleusercontent.com/aida/ALJJyrBtCIY2ECEVLySocGDZ_bi4BZ30_90GQkkY3R3g1oDfGSTHL-xx4XpBMstfzABKlTHPbm9TGdhiS3QKEYiS6vPcdoaQcGSX0psVM_Hdfm1bMDHa4dk-7z0wIvsMAQJh36G8eEEjYe7yGVs2QRUg2X_PQ5jHqCinfZiMQCYQqc5BVKd5gevYHliMqQMZDEiMstJQxH4fz0GTZnko57o0e3SHDiB8v4ZdoSJFJfz57n-IBhfI', desc: 'خمیر دست‌ساز روزانه با پنیر موزارلا و سس مخصوص.', ingredients: 'ترکیبات: پپرونی، ژامبون، قارچ، فلفل دلمه‌ای، پنیر موزارلا' },
+        'double-burger': { title: 'انواع همبرگر (دوبل ذغالی)', price: '۲۸۵,۰۰۰ تومان (قیمت نمونه)', img: 'https://lh3.googleusercontent.com/aida/ALJJyrCNScXaiDRlWp6PSYK3Uuz9LC5X-UFnsnmEYxQ7B7KHAFUFZYLSjehkrEcLIgRKo3AndNRwarclSdTo8tzJv-Xg8ctfFkvO5ivoIsIGNNbFkaBUmekmVDBgQFP8AEtvssaNjKstzO3VQy7fbkD75nTdEPfCJMC6wQ5VNEQLwUxMUiPl-A-isD7K9Arc32x37ETTGTwVU6kvAeiWiMREQYot0xFskbDOMb5MlbkCb9sG9_Hm', desc: 'دو لایه گوشت تازه گریل‌شده روی ذغال با پنیر چدار و نان بریوش.', ingredients: 'ترکیبات: برگر دست‌ساز، چدار، پیاز کاراملی، سس دودی' },
+        'crispy-wings': { title: 'بال و کتف سوخاری', price: '۲۴۰,۰۰۰ تومان (قیمت نمونه)', img: 'https://lh3.googleusercontent.com/aida/ALJJyrCLJf4Bdl2KnDMK29gdqImLtnID0kvtVcS7EDQY2LzDhr9CqMN_Q47pWw8YloSsev-0HDWAgIfCLb0oTATpTTpjsDdgc5gozImxNVb-qLlCQEAFPVRvV-8o9uIpCplfWms2pjkbv-dMD3kFbx-9vY_aDzxnHI9qz8HU1q2QFroVN97AQ98NVUh6-eE0bf-Hcdm-UbiaOD07b9ZNbNbQyklxTm0gAyB09vwQol3n0T2jmDbG', desc: 'تکه‌های ترد و آبدار مرغ مرینیت‌شده با ادویه مخصوص.', ingredients: 'ترکیبات: ۶ تکه بال و کتف، پودر کریسپی، سس سیر و باربیکیو' },
+        'special-fries': { title: 'سیب‌زمینی سرخ‌کرده ویژه', price: '۱۳۵,۰۰۰ تومان (قیمت نمونه)', img: 'https://lh3.googleusercontent.com/aida/ALJJyrAyZiKYP6CCqeFtiFLaoqqrM6AarahdKptuczGGrqFn9ytXpeEaRXNvwy2hAWWhnAwA4v9sm1uimxqCaVGrfirAGdjad5ztIP9QlrqOQlf9ytT3H9YRTyrb-HScNQUYVXEkd4bBYStSO8BGGrhCjMUMyfLnp7IP38p-A_TS_GAn41jCW7w9kkUt7826ov1CvAUgYTOeUoRFgL1bGMeqzRhpCYin_DawDMMwtyi-Iz4PXT4metwXCQ', desc: 'خلال سیب‌زمینی طلایی و ترد با دیپ پنیر چدار داغ.', ingredients: 'ترکیبات: سیب‌زمینی تازه، پاپریکا، آویشن، دیپ پنیر' },
+        'cheese-hotdog': { title: 'هات‌داگ تنوری پنیری', price: '۱۹۵,۰۰۰ تومان (قیمت نمونه)', img: 'https://lh3.googleusercontent.com/aida/ALJJyrCzG_gaRSpdEOFuyjgISpQHYGZzXR04Debdt0V4ZAG7u00C9iA9kt5dt5DR6rdfx9P2O7z_NGR-A4te2NVsGZzAPhXK454RlsC0BUdjJpH2ar-YI2BtkUbHqjfn-LW97g5mkKFJ0qekO5PK2NNFsagH17PcEj5OLV9RVtyKI5CIO_-JB7aJYUaecYU_VWxp-IV7DzeP1t8a3Us60m51jYKb7SxQw0llZW5A1KdsnpVqUyfykPxj', desc: 'هات‌داگ تنوری با پنیر گودا و پیاز سوخاری ترد.', ingredients: 'ترکیبات: هات‌داگ ۹۰٪، پنیر گودا، خیارشور، سس خردل' },
+        'lebanese-falafel': { title: 'فلافل لبنانی ترد', price: '۱۲۵,۰۰۰ تومان (قیمت نمونه)', img: 'https://lh3.googleusercontent.com/aida/ALJJyrAPv5BKWuOzPUwPqwgbk5WkK2v_Qb66irglxBOhSJgxyjweNmYYblWf6p0-bhEYfJDnTwb4z80a0eOz0UAZ1AD0LtYD1-7C9LxMiCeoxhIJ8v4r7nDzmvihKIuuopN9B1yJ4UEIGsfLw-zGsR4RgDpsLSJfdLvghwCrvniH7-CKqYlkf9TiG24omj7uWVBVR_IzAgrhQCINPzmB9YAP8rsxe5zP2cyoWwqxkN8-fiGzV1P2Db0', desc: 'فلافل اصیل لبنانی با سبزیجات معطر و سس تاهینی.', ingredients: 'ترکیبات: نخود، سبزی معطر، ترشی شلغم، سس تاهینی' }
+      };
+
+      const filterPills = document.querySelectorAll('.filter-pill');
+      const productCards = document.querySelectorAll('.product-card');
+
+      function applyFilter(category) {
+        filterPills.forEach((pill) => {
+          const active = pill.dataset.filter === category;
+          pill.classList.toggle('bg-primary', active);
+          pill.classList.toggle('text-on-primary', active);
+          pill.classList.toggle('bg-surface-container-high', !active);
+          pill.classList.toggle('text-on-surface-variant', !active);
+        });
+        productCards.forEach((card) => {
+          const match = category === 'همه' || card.dataset.category === category;
+          card.hidden = !match;
+        });
+      }
+
+      filterPills.forEach((pill) => pill.addEventListener('click', () => applyFilter(pill.dataset.filter)));
+      document.querySelectorAll('.category-card').forEach((card) => {
+        card.addEventListener('click', () => {
+          applyFilter(card.dataset.filterTarget);
+          document.getElementById('popular-menu')?.scrollIntoView({ behavior: 'smooth' });
+        });
+      });
+
+      const modal = document.getElementById('product-detail-modal');
+      document.querySelectorAll('[data-open-product]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const item = products[btn.dataset.openProduct];
+          if (!item || !modal) return;
+          document.getElementById('modal-product-img').src = item.img;
+          document.getElementById('modal-product-img').alt = item.title;
+          document.getElementById('modal-product-title').textContent = item.title;
+          document.getElementById('modal-product-price').textContent = item.price;
+          document.getElementById('modal-product-desc').textContent = item.desc;
+          document.getElementById('modal-product-ingredients').textContent = item.ingredients;
+          modal.showModal();
+        });
+      });
+      document.getElementById('modal-close-btn')?.addEventListener('click', () => modal?.close());
+
+      const drawer = document.getElementById('mobile-nav-drawer');
+      document.getElementById('mobile-menu-open')?.addEventListener('click', () => drawer?.showModal());
+      document.getElementById('mobile-menu-close')?.addEventListener('click', () => drawer?.close());
+      document.querySelectorAll('.drawer-link').forEach((link) => link.addEventListener('click', () => drawer?.close()));
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,6 @@
+{
+  "name": "فست‌فود حمید",
+  "description": "اپلیکیشن موبایل و منوی دیجیتال فست‌فود حمید — پیتزا، برگر ذغالی، سوخاری، پیش‌غذا، ساندویچ و فلافل لبنانی با امکان سفارش تلفنی مستقیم و نصب روی موبایل.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

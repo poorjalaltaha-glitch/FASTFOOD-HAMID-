@@ -1,0 +1,107 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-deep-black: #0B0B0D;
+  --color-dark-charcoal: #171719;
+  --color-vibrant-red: #E52323;
+  --color-golden-yellow: #FFC928;
+  --color-warm-gold: #D9A441;
+  --color-primary: #E52323;
+  --color-on-primary: #FFFFFF;
+  --color-primary-container: #410002;
+  --color-on-primary-container: #FFDAD5;
+  --color-secondary: #FFC928;
+  --color-on-secondary: #0B0B0D;
+  --color-secondary-container: #3E2E00;
+  --color-on-secondary-container: #FFDF95;
+  --color-tertiary: #D9A441;
+  --color-on-tertiary: #0B0B0D;
+  --color-surface: #0B0B0D;
+  --color-on-surface: #FFFFFF;
+  --color-surface-container-low: #121215;
+  --color-surface-container: #171719;
+  --color-surface-container-high: #222226;
+  --color-surface-container-highest: #2E2E34;
+  --color-on-surface-variant: #C8C6C8;
+  --color-outline: #929092;
+  --color-outline-variant: #303032;
+  --color-success: #22C55E;
+  --color-error: #FF5449;
+
+  --font-display: "Lalezar", "Vazirmatn", sans-serif;
+  --font-headline: "Vazirmatn", sans-serif;
+  --font-body: "Vazirmatn", sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-body);
+    background-color: #0B0B0D;
+    color: #FFFFFF;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    min-height: 100dvh;
+    overflow-x: hidden;
+  }
+
+  button, a {
+    touch-action: manipulation;
+  }
+}
+
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+
+.pt-safe {
+  padding-top: env(safe-area-inset-top);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes sheetSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-slide-up {
+  animation: fadeSlideUp 220ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-sheet-up {
+  animation: sheetSlideUp 260ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-slide-up,
+  .animate-sheet-up {
+    animation: none;
+  }
+}
