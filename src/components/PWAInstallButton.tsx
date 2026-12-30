@@ -86,7 +86,7 @@ export function PWAInstallButton({variant = 'header'}: PWAInstallButtonProps) {
             <div className="flex items-start justify-between gap-3 pb-4 border-b border-[#303032]">
               <div className="flex items-center gap-3">
                 <img
-                  src="/pwa-192x192.png"
+                  src={`${import.meta.env.BASE_URL}pwa-192x192.png`}
                   alt="آیکون فست‌فود حمید"
                   className="h-12 w-12 rounded-xl border border-[#303032]"
                 />
